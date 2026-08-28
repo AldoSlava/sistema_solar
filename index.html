@@ -13,7 +13,7 @@
     // COMPONENTE: campo-estrellas
     // Un "componente" en A-Frame es una pieza de comportamiento que le
     // puedes pegar a cualquier entidad con un atributo HTML, por ejemplo:
-    //   <a-scene campo-estrellas="cantidad: 150">
+    //   <a-scene campo-estrellas="cantidad: 550">
     // Aquí lo usamos para crear muchas estrellitas de fondo sin tener
     // que escribir 150 líneas de <a-sphere> a mano en el HTML.
     // ------------------------------------------------------------------
@@ -175,6 +175,37 @@
                 material="side: double; shader: flat"></a-ring>
       </a-sphere>
     </a-entity>
+
+     <!-- ============================================================
+         URANO — igual que los demás, pero le agregamos un anillo
+         como hijo de la esfera para que gire pegado al planeta
+         ============================================================ -->
+    <a-entity position="0 1.9 0"
+              animation="property: rotation; to: 0 360 0; loop: true; dur: 55000; easing: linear">
+      <a-sphere position="7 0 0" radius="0.55" color="#E6C68C"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 1000; easing: linear">
+        <!-- El anillo es hijo de la esfera: hereda su posición y gira con ella -->
+        <a-ring radius-inner="0.65" radius-outer="1" rotation="90 0 0" color="#C9B37E"
+                material="side: double; shader: flat"></a-ring>
+      </a-sphere>
+    </a-entity>
+
+     <!-- ============================================================
+         NEPTUNO — igual que los demás, pero le agregamos un anillo
+         como hijo de la esfera para que gire pegado al planeta
+         ============================================================ -->
+    <a-entity position="0 2.1 0"
+              animation="property: rotation; to: 0 360 0; loop: true; dur: 60000; easing: linear">
+      <a-sphere position="7 0 0" radius="0.48" color="#E6C68C"
+                animation="property: rotation; to: 0 360 0; loop: true; dur: 1000; easing: linear">
+        <!-- El anillo es hijo de la esfera: hereda su posición y gira con ella -->
+        <a-ring radius-inner="0.65" radius-outer="1" rotation="90 0 0" color="#C9B37E"
+                material="side: double; shader: flat"></a-ring>
+      </a-sphere>
+    </a-entity>
+
+
+    
 
     <!-- ============================================================
          EL JUGADOR (rig): el punto 0 0 0 sobre el que giran los planetas.
